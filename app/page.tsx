@@ -107,28 +107,38 @@ const experiences: Experience[] = [
     mark: 'microsoft',
     bullets: [
       <>
-        Led <strong>10 solutions engineers</strong> and worked with sales,
-        product, and security teams to roll out Azure, Copilot, Foundry,
-        Fabric, and GitHub products for enterprise customers.
+        Own <strong>end-to-end delivery</strong> for Azure, Copilot, Foundry,
+        Fabric &amp; GitHub products, translating complex enterprise workflows
+        into scoped solutions, clear architecture, and rollout plans from
+        discovery through production adoption
       </>,
       <>
-        Built AI prototypes and integrations, debugged agent failures, and
-        ran pilots that shortened <strong>sales cycles by 27%</strong> and
-        increased <strong>deal closure rates by 33%</strong>.
+        Personally <strong>write and review production-grade code</strong> for
+        full-stack AI prototypes, microservices, evaluation harness and
+        integrations; debug agent and workflow failures and run successful
+        pilots for production, shortening <strong>sales cycles by 27%</strong>{' '}
+        and <strong>increasing deal closure rates by 33%</strong>
       </>,
       <>
-        Used tracing, evaluations, and monitoring to identify failures
-        before rollout. Teams launched <strong>35% faster</strong> and
-        maintained <strong>99.9% uptime</strong>.
+        <strong>Own production quality</strong> through tracing, evals,
+        monitoring, production metrics and failure-mode analysis; balance
+        reliability, safety, latency and cost to{' '}
+        <strong>accelerate launches by 35%</strong> and{' '}
+        <strong>sustain 99.9% uptime</strong> across environments
       </>,
       <>
-        Turned recurring customer problems into reusable architectures,
-        playbooks, and workshops that cut <strong>time to value by 40%</strong>.
+        Partner across sales, engineering, product, security and customer
+        success teams to communicate technical tradeoffs, delivery blockers and
+        guide production rollouts, contributing to{' '}
+        <strong>SMB and Enterprise deal growth of 24%</strong> and{' '}
+        <strong>98% positive customer feedback</strong>
       </>,
       <>
-        Ranked in the <strong>top 10%</strong> across a $40M+ portfolio
-        and exceeded personal KPIs by 180%. The team contributed to
-        24% deal growth and earned 98% positive customer feedback.
+        Codify field problems into reusable architecture, playbooks, and
+        workshops that <strong>reduce customer time-to-value by 40%</strong>;{' '}
+        <strong>ranked in the top 10%</strong> across a{' '}
+        <strong>$20M+ portfolio</strong> and{' '}
+        <strong>exceeded personal KPIs by 180%</strong>
       </>,
     ],
   },
@@ -519,8 +529,7 @@ export default function Home() {
               building AI, cloud, and payments products.
             </p>
             <p>
-              At Microsoft, I led a team of 10 solutions engineers and
-              supported a $40M+ portfolio of Azure, Copilot, and GitHub
+              At Microsoft, I supported a $20M+ portfolio of Azure, Copilot, and GitHub
               products serving more than 5 million monthly users.
             </p>
             <p>
@@ -536,7 +545,7 @@ export default function Home() {
               <span>years experience</span>
             </div>
             <div>
-              <strong>$40M+</strong>
+              <strong>$20M+</strong>
               <span>portfolio supported</span>
             </div>
             <div>
