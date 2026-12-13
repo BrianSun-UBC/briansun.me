@@ -102,7 +102,7 @@ const experiences: Experience[] = [
   {
     company: 'Microsoft',
     location: 'Vancouver, BC',
-    role: 'Staff Solutions Engineer (L64), Cloud & AI',
+    role: 'Senior Solution Engineer II, Cloud & AI',
     period: 'Feb 2024 — Nov 2026',
     mark: 'microsoft',
     bullets: [
