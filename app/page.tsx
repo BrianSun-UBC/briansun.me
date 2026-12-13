@@ -73,8 +73,8 @@ const socialLinks = [
     icon: LinkedInIcon,
   },
   {
-    label: 'Resume (Sep 2026)',
-    href: '/Brian-Sun-Resume-2026-09-17.pdf',
+    label: 'Resume',
+    href: '/Brian-Sun-Resume.pdf?v=73f0662b',
     icon: FileText,
     download: true,
   },
