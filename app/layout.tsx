@@ -12,11 +12,14 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
+const title = 'Brian Sun — Solutions Engineer, AI Agent at Cresta';
+const description =
+  'Brian Sun works at Cresta on AI for customer conversations. Previously, he led solutions engineering teams at Microsoft and VoPay.';
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://briansun.me'),
-  title: 'Brian Sun — Staff Solutions Engineer, Cloud & AI',
-  description:
-    'Brian Sun is a Staff Solutions Engineer, Cloud & AI at Microsoft building enterprise AI, cloud, and API products from discovery to production.',
+  title,
+  description,
   alternates: {
     canonical: '/',
   },
@@ -24,7 +27,9 @@ export const metadata: Metadata = {
   creator: 'Brian Sun',
   keywords: [
     'Brian Sun',
-    'Staff Solutions Engineer',
+    'Cresta',
+    'AI Agents',
+    'Solutions Engineering',
     'Azure AI',
     'Enterprise AI',
     'Cloud Architecture',
@@ -34,24 +39,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: 'https://briansun.me',
-    title: 'Brian Sun — Staff Solutions Engineer, Cloud & AI',
-    description: 'Enterprise AI from discovery to production.',
+    title,
+    description,
     siteName: 'Brian Sun',
     locale: 'en_CA',
     images: [
       {
-        url: '/og-card.png',
+        url: '/brian-sun-cresta.png',
         width: 1200,
         height: 630,
-        alt: 'Brian Sun — Staff Solutions Engineer, Cloud & AI',
+        alt: title,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Brian Sun — Staff Solutions Engineer, Cloud & AI',
-    description: 'Enterprise AI from discovery to production.',
-    images: ['/og-card.png'],
+    title,
+    description,
+    images: ['/brian-sun-cresta.png'],
   },
   icons: {
     icon: '/favicon.svg',
