@@ -524,19 +524,57 @@ export default function Home() {
           </div>
           <div className="intro">
             <p>
-              I work at Cresta, where we build AI agents for customer
-              conversations over voice and chat. I’ve spent the past six years
-              building AI, cloud, and payments products.
+              I’m a Solutions Engineer on Cresta’s AI Agent team, helping contact
+              center leaders take voice and chat AI agents from first idea to
+              production systems customers actually want to talk to.
             </p>
             <p>
-              At Microsoft, I supported a $20M+ portfolio of Azure, Copilot, and GitHub
-              products serving more than 5 million monthly users.
+              Over 6+ years across AI, cloud, and fintech, I’ve led customers
+              through the full lifecycle: discovery, solution architecture,
+              prototyping, integration, and rollout. Today that means designing
+              agents that reason, call tools, and take action on a customer’s
+              behalf, running on top of the CCaaS and telephony stack they
+              already have.
             </p>
             <p>
-              Previously, I led Solutions Engineering at VoPay, contributing to
-              $5M in year-over-year growth, and co-founded an ecommerce
-              analytics platform that scaled beyond $1M in ARR before being
-              acquired.
+              On the voice side, the details decide whether an agent feels
+              natural or frustrating:
+            </p>
+            <ul className="mt-2 mb-5 list-disc space-y-2 pl-6 marker:text-blue-400">
+              <li>Low-latency streaming pipelines across ASR, LLM, and TTS</li>
+              <li>Natural turn-taking, barge-in, and interruption handling</li>
+              <li>
+                Backend and CRM integrations through tool and API calls (order
+                lookup, auth, payments, scheduling)
+              </li>
+              <li>
+                Warm handoff to a human agent with full context, via SIP/queue
+                routing and transfer logic
+              </li>
+            </ul>
+            <p>What I care about most:</p>
+            <ul className="mt-2 mb-5 list-disc space-y-2 pl-6 marker:text-blue-400">
+              <li>
+                Solving the business problem behind the request, such as
+                deflection, AHT, and CSAT
+              </li>
+              <li>
+                Production reliability: guardrails, pre-launch simulation and
+                evaluation, QA on live conversations, and monitoring and
+                iteration after go-live
+              </li>
+              <li>
+                Measurable outcomes: containment, resolution rate, transfer
+                reasons, and customer experience, reported in a way that works
+                for both engineers and executives
+              </li>
+            </ul>
+            <p>
+              I’m always glad to connect with people building AI agents and
+              voice AI. Feel free to{' '}
+              <a className="text-blue-300 underline underline-offset-4" href="#contact">
+                reach out!
+              </a>
             </p>
           </div>
           <div className="impact-strip" aria-label="Career highlights">
